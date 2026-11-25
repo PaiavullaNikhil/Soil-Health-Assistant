@@ -1,4 +1,4 @@
-# GKVK Soil Analysis App
+# GKVK - LRI FERTILIZER APP
 
 A full-stack mobile application for farmers to analyze soil health cards and receive crop recommendations.
 
